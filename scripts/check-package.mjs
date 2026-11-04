@@ -18,7 +18,7 @@ assert.equal(manifest.typeScriptVersion, '5.6')
 assert.deepEqual(manifest.dependencies, {
   '@types/node': '22.20.1',
   'pg-protocol': '1.16.0',
-  'pg-types': 'npm:@stackline/pg-types@1.0.3'
+  'pg-types': 'npm:@stackline/pg-types@1.0.4'
 })
 assert.equal(manifest.peerDependencies, undefined)
 assert.equal(manifest.scripts.preinstall, undefined)
