@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/types-pg/)** | **[npm](https://www.npmjs.com/package/@stackline/types-pg)** | **[Issues](https://github.com/alexandroit/stackline-types-pg/issues)** | **[Repository](https://github.com/alexandroit/stackline-types-pg)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
 
@@ -28,7 +28,7 @@ the packed package in clean TypeScript consumers.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/types-pg@1.0.3` |
+| Package | `@stackline/types-pg@1.0.4` |
 | Node.js runtime | `>=16` |
 | CommonJS / primary entry | `./index.js` |
 | Type declarations | `index.d.ts` |

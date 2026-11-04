@@ -6,9 +6,10 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const manifest = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
+const lock = JSON.parse(await readFile(path.join(root, 'package-lock.json'), 'utf8'))
 
 assert.equal(manifest.name, '@stackline/types-pg')
-assert.equal(manifest.version, '1.0.1')
+assert.equal(manifest.version, lock.packages[''].version)
 assert.equal(manifest.types, 'index.d.ts')
 assert.equal(manifest.main, './index.js')
 assert.equal(manifest.type, 'commonjs')
@@ -17,7 +18,7 @@ assert.equal(manifest.typeScriptVersion, '5.6')
 assert.deepEqual(manifest.dependencies, {
   '@types/node': '22.20.1',
   'pg-protocol': '1.16.0',
-  'pg-types': 'npm:@stackline/pg-types@1.0.0'
+  'pg-types': 'npm:@stackline/pg-types@1.0.3'
 })
 assert.equal(manifest.peerDependencies, undefined)
 assert.equal(manifest.scripts.preinstall, undefined)

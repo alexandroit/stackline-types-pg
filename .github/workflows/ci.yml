@@ -48,6 +48,16 @@ jobs:
         if: matrix.node == '26'
         run: npx --yes publint@0.3.24 . --strict
 
+      - name: Pack the validated release candidate
+        if: matrix.node == '26'
+        run: mkdir -p artifact && npm pack --ignore-scripts --pack-destination artifact
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: matrix.node == '26'
+        with:
+          name: npm-package
+          path: artifact/*.tgz
+          if-no-files-found: error
+
   codeql:
     name: CodeQL
     runs-on: ubuntu-latest
